@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>Terms of Use · 使用条款 | UClock</title>
+<meta name="description" content="Use the free clocks or unlock the full collection with UClock Pro. 你可以使用免费时钟，也可以通过 U时钟典藏会员解锁所有全屏时钟。">
+<script>
+function setLanguage() {
+  const zh = location.hash === '#zh' || (!location.hash && /^zh/i.test(navigator.language))
+  document.documentElement.dataset.language = zh ? 'zh' : 'en'
+  document.documentElement.lang = zh ? 'zh-Hans' : 'en'
+  for (const a of document.querySelectorAll('.brand, nav a')) {
+    const page = a.getAttribute('href').split('#')[0]
+    a.setAttribute('href', page + (zh ? '#zh' : '#en'))
+  }
+}
+setLanguage()
+document.addEventListener('DOMContentLoaded', setLanguage)
+window.addEventListener('hashchange', setLanguage)
+</script>
+<style>
+:root{color-scheme:light;--ink:#1c1d21;--muted:#55575e;--accent:#8b5106;--rule:#e6e5e2;--canvas:#fafaf9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--canvas);color:var(--ink);-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+body{line-height:1.6;-webkit-font-smoothing:antialiased}
+[data-language="en"] [data-copy="zh"],[data-language="zh"] [data-copy="en"]{display:none}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #086dca;outline-offset:4px;border-radius:6px}
+.frame{width:min(100% - 48px,944px);margin-inline:auto}
+header{border-bottom:1px solid var(--rule);background:#fff}
+.bar,.brand,nav,.languages,footer,.hero,.email{display:flex;align-items:center}
+.bar{gap:30px;min-height:74px;justify-content:space-between}
+.brand,.bar a,.email{text-decoration:none}
+.brand{font-size:22px;letter-spacing:-.7px;font-weight:700;gap:10px;color:var(--ink)}
+.logo{border-radius:27%;box-shadow:0 2px 4px #8053151e;flex-shrink:0}
+nav{gap:clamp(18px,3.7vw,40px);margin-left:auto;font-size:15px}
+nav a{display:flex;align-items:center;min-height:44px;color:var(--muted)}
+nav a[aria-current]{font-weight:650;color:var(--ink);text-decoration:underline;text-underline-offset:9px;text-decoration-color:#dc952d;text-decoration-thickness:2px}
+.languages{gap:2px;background:#f0efed;padding:3px;border-radius:10px;font-size:13px}
+.languages a{color:#585859;padding:6px 11px;border-radius:8px;white-space:nowrap}
+[data-language="en"] .languages [lang="en"],[data-language="zh"] .languages [lang="zh-Hans"]{color:var(--ink);background:#fff;box-shadow:0 1px 4px #3e2d121c;font-weight:600}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin-block:34px 38px;padding:clamp(28px,5vw,54px);border-radius:32px;min-height:280px;background:radial-gradient(ellipse at 99% 100%,#f3dbb2 0,transparent 64%),linear-gradient(110deg,#faf6ee,#fcf5e6);border:1px solid #eee6d9;justify-content:space-between;gap:20px}
+.intro{max-width:550px}
+.kicker{font-weight:600;font-size:14px;line-height:1.45;color:#805016;margin-bottom:12px}
+h1{line-height:1.09;font-size:clamp(36px,5vw,54px);font-weight:700;letter-spacing:-.048em;text-wrap:balance}
+:lang(zh-Hans) h1{letter-spacing:-.03em;line-height:1.24}
+.lead{font-size:clamp(17px,2vw,20px);line-height:1.55;margin-top:15px;color:#494238;max-width:49ch;text-wrap:pretty}
+.hero .email{margin-top:22px}
+.email{display:inline-flex;background:#262523;color:white;font-size:16px;gap:10px;padding:11px 19px;border-radius:24px;font-weight:500;max-width:100%;min-height:46px}
+.email:hover{background:#43413e;text-decoration:none}
+.email svg{flex-shrink:0}
+.dial{width:clamp(150px,22vw,210px);aspect-ratio:1;flex-shrink:0;filter:drop-shadow(5px 13px 10px #80531b20)}
+.content{max-width:706px;margin-inline:auto}
+section{border-bottom:1px solid var(--rule);padding:26px 0 28px}
+section:first-child{padding-top:0}
+h2{font-size:clamp(20px,2.5vw,23px);line-height:1.35;letter-spacing:-.02em;font-weight:640;text-wrap:pretty}
+section p,.contact p{color:var(--muted);font-size:17px;line-height:1.7;margin-top:9px;overflow-wrap:anywhere}
+:lang(zh-Hans) p{line-height:1.8}
+strong{font-weight:600;color:var(--ink)}
+.contact{margin:36px auto 44px;border:1px solid var(--rule);border-radius:24px;background:#fff;padding:clamp(22px,4vw,34px)}
+.contact .email{margin-top:18px}
+footer{gap:12px;justify-content:space-between;flex-wrap:wrap;color:#64646a;font-size:13px;padding:22px 0 32px;border-top:1px solid var(--rule)}
+@media(max-width:690px){
+.frame{width:calc(100% - 36px)}
+.bar{flex-wrap:wrap;gap:4px 10px;padding:14px 0 4px}
+.brand{font-size:20px;gap:7px}
+.logo{width:31px;height:31px}
+nav{flex-basis:100%;order:3;justify-content:space-between;margin-inline:3px}
+.hero{display:block;min-height:0;margin:19px 0 28px;padding:27px 23px;border-radius:24px}
+.dial{position:absolute;inset:14px 18px auto auto;width:62px;z-index:-1}
+.kicker{display:flex;align-items:center;min-height:36px;margin:0 60px 23px 0;font-size:13px}
+h1{font-size:clamp(28px,7.65vw,39px)}
+.lead,section p,.contact p{font-size:16px}
+.lead{margin-top:10px}
+.email{font-size:15px;padding:10px 15px;gap:8px}
+.content{padding-inline:4px}
+section{padding:22px 0}
+.contact{margin:26px 0 32px;padding:22px}
+}
+@media(max-width:355px){.frame{width:calc(100% - 28px)}.languages a{padding-inline:8px}.hero,.contact{padding-inline:17px}.email{font-size:14px;padding-inline:12px}.dial{right:13px}.kicker{font-size:12px}}
+@media print{.languages,nav,.dial{display:none}.hero,.contact{background:none;border:0;padding:0;min-height:0}.email{background:none;color:inherit;padding:0}.email svg{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar frame">
+<a class="brand" href="./index.html"><svg class="logo" width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="11" fill="#f8e2b6"/><circle cx="20" cy="20" r="15" fill="#fffaf0" stroke="#e0bb76" stroke-width="1.4"/><path d="M12 15L20 20L29 13" stroke="#272520" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="20" r="1.9" fill="#bd770e"/></svg>UClock</a>
+<nav aria-label="UClock">
+<a href="./index.html"><span data-copy="en" lang="en">Support</span><span data-copy="zh" lang="zh-Hans">技术支持</span></a>
+<a href="./privacy.html"><span data-copy="en" lang="en">Privacy</span><span data-copy="zh" lang="zh-Hans">隐私政策</span></a>
+<a href="./terms.html" aria-current="page"><span data-copy="en" lang="en">Terms</span><span data-copy="zh" lang="zh-Hans">使用条款</span></a>
+</nav>
+<div class="languages" role="group" aria-label="Language / 语言">
+<a href="#en" lang="en" hreflang="en">English</a>
+<a href="#zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+</div>
+</div>
+</header>
+<main class="frame">
+<article data-copy="en" lang="en">
+<div class="hero">
+<div class="intro">
+<p class="kicker">Effective December 16, 2026</p>
+<h1>Terms of Use</h1>
+<p class="lead">Use the free clocks or unlock the full collection with UClock Pro.</p>
+
+</div>
+<svg class="dial" viewBox="0 0 200 200" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="metal-en" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#dfaa59"/><stop offset=".36" stop-color="#fff4c5"/><stop offset=".78" stop-color="#c58a39"/><stop offset="1" stop-color="#f0cb83"/></linearGradient>
+<linearGradient id="paper-en" x1="0" y1="0" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f9f4e9"/></linearGradient>
+</defs>
+<circle cx="100" cy="100" r="97" fill="url(#metal-en)"/>
+<circle cx="100" cy="100" r="91" fill="url(#paper-en)" stroke="#9e661e" stroke-opacity=".56"/>
+<circle cx="100" cy="100" r="80" fill="none" stroke="#776a56" stroke-opacity=".56" stroke-width="4" stroke-dasharray="1.2 7.17758" stroke-dashoffset=".6"/>
+<circle cx="100" cy="100" r="77" fill="none" stroke="#433d35" stroke-width="11" stroke-dasharray="3.4 36.9171" stroke-dashoffset="1.7"/>
+<path d="M64 76L100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" stroke="#292824"/>
+<path d="M100 100L150 62" stroke="#292824" stroke-linecap="round" stroke-width="5"/>
+<path d="M110 81L63 171" stroke="#c17610" stroke-width="2"/>
+<circle cx="100" cy="100" r="6" fill="#cb801f"/><circle cx="100" cy="100" r="2" fill="#fff1cc"/>
+</svg>
+</div>
+<div class="content">
+<section>
+<h2>App license</h2>
+<p>Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard End User License Agreement</a> governs your license to use UClock.</p>
+</section>
+<section>
+<h2>UClock Pro options</h2>
+<p>Monthly and yearly plans are auto-renewing subscriptions. Lifetime is a one-time purchase with no recurring fee. Each option unlocks all full-screen clocks. You can see the price and billing period before you confirm your purchase.</p>
+</section>
+<section>
+<h2>Payment and renewal</h2>
+<p>Apple charges your Apple Account when you confirm a purchase. Subscriptions renew automatically unless you cancel at least 24 hours before the current period ends. Apple charges the applicable renewal price during the final 24 hours of that period.</p>
+</section>
+<section>
+<h2>Changing or canceling a subscription</h2>
+<p>Open Settings on your iPhone or iPad, tap your name, then select <strong>Subscriptions → UClock</strong> to manage or cancel your plan.</p>
+</section>
+<section>
+<h2>Restoring purchases and refunds</h2>
+<p>To restore an eligible purchase, sign in with the original Apple Account and open <strong>Settings → Restore</strong> in UClock. Apple handles refund requests under its App Store policies.</p>
+</section>
+<aside class="contact">
+<h2>Questions about these terms?</h2>
+<p>Contact us by email or visit <a href="./index.html#en">UClock Support</a> for help with your purchase.</p>
+<a class="email" href="mailto:3423514626@qq.com"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="3.5" width="18" height="13" rx="3"/><path d="m2 5 8 6 8-6"/></svg><span>3423514626@qq.com</span></a>
+</aside>
+</div>
+</article>
+<article data-copy="zh" lang="zh-Hans">
+<div class="hero">
+<div class="intro">
+<p class="kicker">2026 年 12 月 16 日生效</p>
+<h1>使用条款</h1>
+<p class="lead">你可以使用免费时钟，也可以通过 U时钟典藏会员解锁所有全屏时钟。</p>
+
+</div>
+<svg class="dial" viewBox="0 0 200 200" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="metal-zh" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#dfaa59"/><stop offset=".36" stop-color="#fff4c5"/><stop offset=".78" stop-color="#c58a39"/><stop offset="1" stop-color="#f0cb83"/></linearGradient>
+<linearGradient id="paper-zh" x1="0" y1="0" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f9f4e9"/></linearGradient>
+</defs>
+<circle cx="100" cy="100" r="97" fill="url(#metal-zh)"/>
+<circle cx="100" cy="100" r="91" fill="url(#paper-zh)" stroke="#9e661e" stroke-opacity=".56"/>
+<circle cx="100" cy="100" r="80" fill="none" stroke="#776a56" stroke-opacity=".56" stroke-width="4" stroke-dasharray="1.2 7.17758" stroke-dashoffset=".6"/>
+<circle cx="100" cy="100" r="77" fill="none" stroke="#433d35" stroke-width="11" stroke-dasharray="3.4 36.9171" stroke-dashoffset="1.7"/>
+<path d="M64 76L100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" stroke="#292824"/>
+<path d="M100 100L150 62" stroke="#292824" stroke-linecap="round" stroke-width="5"/>
+<path d="M110 81L63 171" stroke="#c17610" stroke-width="2"/>
+<circle cx="100" cy="100" r="6" fill="#cb801f"/><circle cx="100" cy="100" r="2" fill="#fff1cc"/>
+</svg>
+</div>
+<div class="content">
+<section>
+<h2>应用许可</h2>
+<p>你使用 U时钟的许可受 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准最终用户许可协议</a>约束。</p>
+</section>
+<section>
+<h2>典藏会员方案</h2>
+<p>月度会员和年度会员为自动续期订阅。永久会员为一次性购买，不会重复扣费。三种方案均可解锁所有全屏时钟。确认购买前，页面会显示相应价格和计费周期。</p>
+</section>
+<section>
+<h2>付款与续订</h2>
+<p>确认购买后，Apple 会从你的 Apple 账户扣款。除非你在当前订阅周期结束至少 24 小时前取消订阅，否则订阅将自动续期。Apple 会在当前周期结束前的 24 小时内，按届时适用的续订价格扣款。</p>
+</section>
+<section>
+<h2>更改或取消订阅</h2>
+<p>打开 iPhone 或 iPad 的系统「设置」，轻点你的姓名，选择<strong>「订阅」→「U时钟」</strong>，即可管理或取消订阅。</p>
+</section>
+<section>
+<h2>恢复购买与退款</h2>
+<p>使用购买时的 Apple 账户登录后，打开 U时钟的<strong>「设置」→「恢复购买」</strong>，即可恢复符合条件的权益。退款申请由 Apple 按 App Store 政策处理。</p>
+</section>
+<aside class="contact">
+<h2>对条款有疑问？</h2>
+<p>可通过邮件联系我们。如需购买方面的帮助，也可访问<a href="./index.html#zh">技术支持页面</a>。</p>
+<a class="email" href="mailto:3423514626@qq.com"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="3.5" width="18" height="13" rx="3"/><path d="m2 5 8 6 8-6"/></svg><span>3423514626@qq.com</span></a>
+</aside>
+</div>
+</article>
+</main>
+<footer class="frame"><span>© 2026 UClock</span><span dir="ltr">com.huyeapp.uclock</span></footer>
+</body>
+</html>
